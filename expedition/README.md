@@ -1,5 +1,87 @@
 [Home](../README.md)
 
+Saç Kayası :1
+==============
+
+-   Elevation: 2,805m
+-   Summit Date: November 28, 2026
+
+# A Winter Ridge Traverse in the Aladağlar
+
+I finished my preparations on Friday, November 27, and set off at around 7:45 p.m. I arrived at the TDF mountain hut at approximately 10:45 p.m. I pitched my tent underneath the pine trees beside my car, in the same spot I had used on previous trips. By the time I lay down, it was 11:20 p.m.
+
+I woke up in my tent at around 5:35 a.m. and set off towards Pınarbaşı. At approximately 6:10, I reached the farthest point I could access by car. There was a fairly steep section of road just ahead, but despite several attempts, my car couldn't make it up. A thin layer of snow on the road was probably partly responsible. My original plan had been to drive another 4 kilometres beyond this point, but that was no longer possible. As a result, I had to revise my climbing itinerary. I parked the car, finished getting ready, had something to eat and drink, and started the activity at around 6:50 a.m. I followed the road for approximately 4 kilometres, gaining around 400 metres in elevation and reaching an altitude of about 2,400 metres. From there, I left the road to the left and continued uphill across the open terrain. As I gained elevation, the magnificent and familiar summits of the Aladağlar gradually came into view behind me. First İspir and Davlumbaz appeared, followed by Büyük Demirkazık and the surrounding peaks, revealing themselves one after another. About 100 metres below my first objective, Saç Kayası, I came across a cave. It was surprisingly large, so I took some time to explore it before continuing towards the summit. I reached Saç Kayası at around 10:00 a.m. The final 5–10 metres involved a rather steep scramble over the rocks. Once I reached the top, however, I noticed that there was a much easier way around from slightly farther back. Since there was no summit cairn at Saç Kayası, I built one myself. At approximately 10:35, I reached Aktepe and built another summit cairn there. From Aktepe, I began a long traverse towards Kılıç Hill. Kömenlik Plateau lay to my right and Yazıpınar Plateau to my left. Beyond Kömenlik, I could see the peaks I intended to visit after Katırkırı. As I walked, I was also trying to work out the route and decide how best to approach those summits. After the long traverse, I reached Kılıç Hill at around 12:35 p.m., following its partly rocky ridge directly to the summit. The traverse from Aktepe had taken approximately two hours. I had climbed Kılıç Hill just two weeks earlier, after visiting Mount Maden. The distance and elevation difference between Kılıç Hill and Maden are relatively small, and I estimated that going there and back would take around 45 minutes to an hour. I thought I might need that time later in the day, so I decided to skip Mount Maden and continue directly towards Katırkırı. I reached Katırkırı at 1:15 p.m. From there, I descended to Kar Gediği, at an elevation of around 3,100 metres, and climbed back up on the opposite side. My next objective was Eğri, which I reached at 2:25 p.m. It is worth mentioning that this peak has sometimes been confused with Eğritepe, located beside Birocak on the southern side of the Aladağlar. They are different summits. I then continued to nearby Akşit Hill, reaching its summit at 2:45 p.m., followed by Eğrigedik at 3:20 p.m. My original plan after Eğrigedik had been to continue first to Keklik Kayası and then to Uçuk Hill. However, I had already removed Uçuk Hill from the itinerary because I hadn't been able to drive as far as planned. Looking towards Keklik Kayası from Eğrigedik, I estimated that it would take at least another two hours to reach, including a climb of approximately 350 metres. Given the time, I decided to abandon that objective as well. My planned descent route followed a tractor track passing between Eğrigedik and Keklik Kayası. This track eventually led all the way back to my car. There were still two more summits I could include without making a major detour. I reached Avluk Hill at 4:10 p.m., then returned to the track and continued downhill. I also made a short detour to Hırsızyurdu Kayası, which was almost directly beside the road, reaching its summit at 4:50 p.m. After that, I continued the long descent towards the car. By the time I reached the Karagöl junction, darkness was approaching rapidly. I finally arrived at my car at around 6:45 p.m. I drove down to Pınarbaşı and stopped once again at Müftü Baba'nın Yeri for something to eat. After dinner, I returned to my tent at the TDF mountain hut at approximately 8:30 p.m. I spent the night there, rested, and left Demirkazık at around 6:20 a.m. the following morning.
+![](pics/20261128_SacKayasi.jpeg "Saç Kayası Summit – 28 November 2026")
+![](pics/20261128_SacKayasi2.jpeg "Saç Kayası Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Hırsızyurdu Kayası :1
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Hırsızyurdu Kayası at approximately 4:50 p.m., marking the seventh summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Hirsizyurdu.jpeg "Hırsızyurdu Kayası Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Avluk :1
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Avluk Hill at approximately 4:50 p.m., marking the sixth summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Avluk.jpeg "Avluk Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Eğrigedik :1
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Eğrigedik at approximately 4:50 p.m., marking the fifth summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Egrigedik.jpeg "Eğrigedik Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Katırkırı :1
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Katırkırı at approximately 4:50 p.m., marking the fourth summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Katirkiri.jpeg "Katırkırı Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Kılıç :2
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Kılıç Hill at approximately 4:50 p.m., marking the third summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Kilic.jpeg "Kılıç Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
+Aktepe :1
+==============
+
+-   Elevation: 2,816m
+-   Summit Date: November 28, 2026
+
+On November 28, 2026, I reached the summit of Aktepe at approximately 4:50 p.m., marking the second summit of the winter ridge traverse in the Aladağlar from Sulucaova described above.
+![](pics/20261128_Aktepe.jpeg "Aktepe Summit – 28 November 2026")
+<iframe frameBorder="0" scrolling="no" src="https://www.wikiloc.com/wikiloc/embedv2.do?id=298562851&elevation=on&images=on&maptype=H" width="600" height="500"></iframe><div style="color:#777;font-size:11px;line-height:16px;">Powered by&nbsp;<a style="color:#4C8C2B;font-size:11px;line-height:16px;" target="_blank" href="https://www.wikiloc.com">Wikiloc</a></div>
+
+
 Güneyyaka :1
 ==============
 
